@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "insert-into-table",
+  "name": "Insert Into Table",
+  "summary": "ASP.NET web form to insert, update and delete SQL Server records. Its README says it is not deployed and still in progress.",
+  "type": "web",
+  "status": "paused",
+  "version": null,
+  "progress": null,
+  "lastUpdated": "2026-12-31",
+  "links": {
+    "live": null,
+    "play": null,
+    "store": null,
+    "repo": "https://github.com/sweathkumar/Insert-Into-Table"
+  },
+  "release": {
+    "track": null,
+    "versionCode": null,
+    "testersOptedIn": null,
+    "testersNeeded": null
+  },
+  "done": [],
+  "next": [],
+  "blockers": [],
+  "needsMe": []
+}
